@@ -19,7 +19,7 @@ This project upgrades my Lab 2 portfolio using modern CSS. It is built with only
 ## Folder Structure
 
 ```
-Yashika_Portfolio_Lab3/
+Deepshikha_Portfolio_Lab3/
 ├── index.html
 ├── README.md
 ├── css/
