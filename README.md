@@ -1,6 +1,6 @@
 # Lab 3 – Responsive Portfolio Website
 
-**Student:** Yashika Singla
+**Student:** Deepshikha Reddu
 **Course:** BCA (AI & Data Science), 1st Semester
 **Lab:** Web Development – Lab 3
 
